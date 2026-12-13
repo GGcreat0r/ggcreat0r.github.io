@@ -14,10 +14,12 @@
 <style>
 @font-face{font-family:"Space Grotesk";font-weight:500;font-display:swap;src:url(assets/fonts/space-grotesk-latin-500-normal.woff2) format("woff2")}
 @font-face{font-family:"Space Grotesk";font-weight:700;font-display:swap;src:url(assets/fonts/space-grotesk-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Manrope";font-weight:500;font-display:swap;src:url(assets/fonts/manrope-cyrillic-500-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Manrope";font-weight:700;font-display:swap;src:url(assets/fonts/manrope-cyrillic-700-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
 :root{
   --bg:#F5F3EE; --ink:#121212; --muted:#5E5C57; --line:#DEDAD2; --card:#FFFFFF;
   --accent:#4B3BFF; --accent-ink:#FFFFFF;
-  --head:"Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --head:"Space Grotesk", "Manrope", ui-sans-serif, system-ui, sans-serif;
   --body:ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --r:24px;
 }
@@ -49,6 +51,11 @@ nav.top ul a{text-decoration:none;font:500 15px/1 var(--head);color:var(--muted)
 nav.top ul a:hover{color:var(--ink)}
 nav.top .btn{padding:10px 16px;font-size:14px}
 @media (max-width:700px){nav.top ul li.hide-sm{display:none}}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--card)}
+.lang button{border:0;background:transparent;font:500 13px/1 var(--head);padding:7px 10px;border-radius:999px;cursor:pointer;color:var(--muted)}
+.lang button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+@media (max-width:700px){nav.top ul{gap:12px}}
+
 
 /* hero */
 .hero{padding:72px 0 64px}
@@ -103,7 +110,6 @@ section{scroll-margin-top:80px}
 @media (min-width:700px){.services{grid-template-columns:1fr 1fr}}
 @media (min-width:1050px){.services{grid-template-columns:repeat(4,1fr)}}
 .svc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px 24px;display:flex;flex-direction:column;gap:12px}
-.svc svg{width:34px;height:34px;stroke:var(--accent);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .svc h3{font-size:22px;letter-spacing:-.015em}
 .svc p{color:var(--muted);font-size:16px}
 
@@ -139,27 +145,28 @@ footer a:hover{color:var(--ink)}
   <div class="wrap">
     <a class="brand" href="#top">GGcreat0r<span>.</span></a>
     <ul>
-      <li class="hide-sm"><a href="#work">Work</a></li>
-      <li class="hide-sm"><a href="#services">Services</a></li>
-      <li class="hide-sm"><a href="#process">Process</a></li>
-      <li><a class="btn dark" data-fiverr hidden href="#">Hire me</a></li>
+      <li class="hide-sm"><a href="#work" data-i18n="nav_work">Work</a></li>
+      <li class="hide-sm"><a href="#services" data-i18n="nav_services">Services</a></li>
+      <li class="hide-sm"><a href="#process" data-i18n="nav_process">Process</a></li>
+      <li><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="ru">RU</button></div></li>
+      <li><a class="btn dark" data-fiverr hidden href="#" data-i18n="hire">Hire me</a></li>
     </ul>
   </div>
 </nav>
 
 <header class="hero" id="top">
   <div class="wrap">
-    <span class="pill"><i></i>Available for new projects</span>
-    <h1>Websites &amp; web apps for <em>small businesses.</em></h1>
-    <p class="lead">Mobile-first landing pages, business websites and interactive web apps. Designed, built and launched in days, not months.</p>
+    <span class="pill"><i></i><span data-i18n="pill">Available for new projects</span></span>
+    <h1 data-i18n="h1">Websites &amp; web apps for <em>small businesses.</em></h1>
+    <p class="lead" data-i18n="lead">Mobile-first landing pages, business websites and interactive web apps. Designed, built and launched in days, not months.</p>
     <div class="ctas">
-      <a class="btn primary" data-fiverr hidden href="#">Order on Fiverr <span aria-hidden="true">→</span></a>
-      <a class="btn ghost" href="#work">See my work <span aria-hidden="true">↓</span></a>
+      <a class="btn primary" data-fiverr hidden href="#" data-i18n="order">Order on Fiverr <span aria-hidden="true">→</span></a>
+      <a class="btn ghost" href="#work" data-i18n="see">See my work <span aria-hidden="true">↓</span></a>
     </div>
     <div class="facts">
-      <span><b>3</b> live projects</span>
-      <span><b>Mobile-first</b> by default</span>
-      <span><b>No page builders</b>: fast, clean code</span>
+      <span data-i18n="f1"><b>3</b> live projects</span>
+      <span data-i18n="f2"><b>Mobile-first</b> by default</span>
+      <span data-i18n="f3"><b>No page builders</b>: fast, clean code</span>
     </div>
   </div>
 </header>
@@ -167,8 +174,8 @@ footer a:hover{color:var(--ink)}
 <section class="sec" id="work">
   <div class="wrap">
     <div class="sec-head">
-      <div><div class="kicker">Selected work</div><h2>Recent projects</h2></div>
-      <p>Every project is live: open it on your phone and try it yourself.</p>
+      <div><div class="kicker" data-i18n="work_k">Selected work</div><h2 data-i18n="work_h">Recent projects</h2></div>
+      <p data-i18n="work_p">Every project is live: open it on your phone and try it yourself.</p>
     </div>
 
     <div class="work">
@@ -181,11 +188,11 @@ footer a:hover{color:var(--ink)}
         </div>
         <div class="info">
           <span class="num">01</span>
-          <h3>Bisous beauty salon</h3>
-          <span class="type">Business website · Concept</span>
-          <p>A concept redesign for a real beauty salon: a full price list in tabs, partner brands, the team, reviews and one-tap booking buttons. Elegant on desktop, effortless on a phone.</p>
-          <ul class="tags"><li>Business website</li><li>Price list</li><li>Booking-ready</li><li>Mobile-first</li></ul>
-          <a class="btn dark" href="https://ggcreat0r.github.io/bisou-demo/" target="_blank" rel="noopener">Open live demo <span aria-hidden="true">↗</span></a>
+          <h3 data-i18n="p1_h">Bisous beauty salon</h3>
+          <span class="type" data-i18n="p1_t">Business website · Concept</span>
+          <p data-i18n="p1_p">A concept redesign for a real beauty salon: a full price list in tabs, partner brands, the team, reviews and one-tap booking buttons. Elegant on desktop, effortless on a phone.</p>
+          <ul class="tags" data-i18n="p1_tags"><li>Business website</li><li>Price list</li><li>Booking-ready</li><li>Mobile-first</li></ul>
+          <a class="btn dark" href="https://ggcreat0r.github.io/bisou-demo/" target="_blank" rel="noopener"><span data-i18n="demo">Open live demo</span> <span aria-hidden="true">↗</span></a>
         </div>
       </article>
 
@@ -198,11 +205,11 @@ footer a:hover{color:var(--ink)}
         </div>
         <div class="info">
           <span class="num">02</span>
-          <h3>Physics formulas trainer</h3>
-          <span class="type">Web app · Used by real students</span>
-          <p>A quiz app with 174 physics formulas across 13 topics: pick the right formula among look-alikes. Clean math rendering, progress tracking, and it installs on a phone like a native app.</p>
-          <ul class="tags"><li>Web app (PWA)</li><li>Quiz engine</li><li>Math rendering</li><li>Works offline</li></ul>
-          <a class="btn dark" href="https://formuly.egehelp.workers.dev" target="_blank" rel="noopener">Try the app <span aria-hidden="true">↗</span></a>
+          <h3 data-i18n="p2_h">Physics formulas trainer</h3>
+          <span class="type" data-i18n="used">Web app · Used by real students</span>
+          <p data-i18n="p2_p">A quiz app with 174 physics formulas across 13 topics: pick the right formula among look-alikes. Clean math rendering, progress tracking, and it installs on a phone like a native app.</p>
+          <ul class="tags" data-i18n="p2_tags"><li>Web app (PWA)</li><li>Quiz engine</li><li>Math rendering</li><li>Works offline</li></ul>
+          <a class="btn dark" href="https://formuly.egehelp.workers.dev" target="_blank" rel="noopener"><span data-i18n="try">Try the app</span> <span aria-hidden="true">↗</span></a>
         </div>
       </article>
 
@@ -215,11 +222,11 @@ footer a:hover{color:var(--ink)}
         </div>
         <div class="info">
           <span class="num">03</span>
-          <h3>Language exam trainer</h3>
-          <span class="type">Web app · Used by real students</span>
-          <p>A trainer for the Russian language state exam: stress marks, tricky prefixes and vocabulary words. Tap-to-answer interaction, saved progress and smart repetition of mistakes.</p>
-          <ul class="tags"><li>Web app (PWA)</li><li>Saved progress</li><li>Mistake replay</li><li>Works offline</li></ul>
-          <a class="btn dark" href="https://ggcreat0r.github.io/EGE.RU/" target="_blank" rel="noopener">Try the app <span aria-hidden="true">↗</span></a>
+          <h3 data-i18n="p3_h">Language exam trainer</h3>
+          <span class="type" data-i18n="used">Web app · Used by real students</span>
+          <p data-i18n="p3_p">A trainer for the Russian language state exam: stress marks, tricky prefixes and vocabulary words. Tap-to-answer interaction, saved progress and smart repetition of mistakes.</p>
+          <ul class="tags" data-i18n="p3_tags"><li>Web app (PWA)</li><li>Saved progress</li><li>Mistake replay</li><li>Works offline</li></ul>
+          <a class="btn dark" href="https://ggcreat0r.github.io/EGE.RU/" target="_blank" rel="noopener"><span data-i18n="try">Try the app</span> <span aria-hidden="true">↗</span></a>
         </div>
       </article>
     </div>
@@ -229,29 +236,25 @@ footer a:hover{color:var(--ink)}
 <section class="sec" id="services">
   <div class="wrap">
     <div class="sec-head">
-      <div><div class="kicker">Services</div><h2>What I can build for you</h2></div>
-      <p>Clear scope, fixed price, and a working result you can open on your phone.</p>
+      <div><div class="kicker" data-i18n="svc_k">Services</div><h2 data-i18n="svc_h">What I can build for you</h2></div>
+      <p data-i18n="svc_p">Clear scope, fixed price, and a working result you can open on your phone.</p>
     </div>
     <div class="services">
       <div class="svc">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 14h8M10 17h4"/></svg>
-        <h3>Landing pages</h3>
-        <p>One focused page that turns visitors into calls, messages and bookings.</p>
+        <h3 data-i18n="s1_h">Landing pages</h3>
+        <p data-i18n="s1_p">One focused page that turns visitors into calls, messages and bookings.</p>
       </div>
       <div class="svc">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-6 9 6v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-6h6v6"/></svg>
-        <h3>Business websites</h3>
-        <p>Services, prices, team, reviews, map and booking links, all in one fast site.</p>
+        <h3 data-i18n="s2_h">Business websites</h3>
+        <p data-i18n="s2_p">Services, prices, team, reviews, map and booking links, all in one fast site.</p>
       </div>
       <div class="svc">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/><path d="M10 7l2 2 3-3"/></svg>
-        <h3>Web apps &amp; tools</h3>
-        <p>Quizzes, calculators and small tools that install on a phone and work offline.</p>
+        <h3 data-i18n="s3_h">Web apps &amp; tools</h3>
+        <p data-i18n="s3_p">Quizzes, calculators and small tools that install on a phone and work offline.</p>
       </div>
       <div class="svc">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4-3 7.5-7 9-4-1.5-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
-        <h3>Launch &amp; support</h3>
-        <p>Hosting, domain and HTTPS set up for you, plus updates after launch.</p>
+        <h3 data-i18n="s4_h">Launch &amp; support</h3>
+        <p data-i18n="s4_p">Hosting, domain and HTTPS set up for you, plus updates after launch.</p>
       </div>
     </div>
   </div>
@@ -260,17 +263,17 @@ footer a:hover{color:var(--ink)}
 <section class="sec" id="process">
   <div class="wrap">
     <div class="sec-head">
-      <div><div class="kicker">Process</div><h2>How we work together</h2></div>
+      <div><div class="kicker" data-i18n="pr_k">Process</div><h2 data-i18n="pr_h">How we work together</h2></div>
     </div>
     <ol class="steps">
-      <li><h3>Brief</h3><p>You tell me about your business, your clients and what the site must do.</p></li>
-      <li><h3>First version</h3><p>You get a working preview link within a few days, not a static mockup.</p></li>
-      <li><h3>Revisions</h3><p>We polish texts, colors and details until it feels right.</p></li>
-      <li><h3>Launch</h3><p>I publish it on fast hosting and hand over everything you need.</p></li>
+      <li><h3 data-i18n="st1_h">Brief</h3><p data-i18n="st1_p">You tell me about your business, your clients and what the site must do.</p></li>
+      <li><h3 data-i18n="st2_h">First version</h3><p data-i18n="st2_p">You get a working preview link within a few days, not a static mockup.</p></li>
+      <li><h3 data-i18n="st3_h">Revisions</h3><p data-i18n="st3_p">We polish texts, colors and details until it feels right.</p></li>
+      <li><h3 data-i18n="st4_h">Launch</h3><p data-i18n="st4_p">I publish it on fast hosting and hand over everything you need.</p></li>
     </ol>
     <div class="note">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/></svg>
-      <p><b>AI-assisted development.</b> I use modern AI tools to design and build faster, then check every page by hand on desktop and mobile. You get the speed without cutting corners.</p>
+      <p data-i18n="note"><b>AI-assisted development.</b> I use modern AI tools to design and build faster, then check every page by hand on desktop and mobile. You get the speed without cutting corners.</p>
     </div>
   </div>
 </section>
@@ -278,9 +281,9 @@ footer a:hover{color:var(--ink)}
 <section class="sec" data-fiverr hidden>
   <div class="wrap">
     <div class="cta">
-      <h2>Need a website for your business?</h2>
-      <p>Tell me what you need and get a working preview in a few days.</p>
-      <a class="btn light" data-fiverr href="#">Order on Fiverr <span aria-hidden="true">→</span></a>
+      <h2 data-i18n="cta_h">Need a website for your business?</h2>
+      <p data-i18n="cta_p">Tell me what you need and get a working preview in a few days.</p>
+      <a class="btn light" data-fiverr href="#" data-i18n="order">Order on Fiverr <span aria-hidden="true">→</span></a>
     </div>
   </div>
 </section>
@@ -295,6 +298,72 @@ footer a:hover{color:var(--ink)}
 <script>
 /* Ссылка на профиль Fiverr. Пока пусто, все кнопки «Hire me / Order on Fiverr» скрыты. */
 const FIVERR_URL = "";
+
+/* Переводы. Английский берётся прямо из HTML, здесь только остальные языки. */
+const I18N = {
+  ru: {
+    _title: "GGcreat0r — сайты и веб-приложения для малого бизнеса",
+    _desc: "Сайты, лендинги и веб-приложения для малого бизнеса, удобные с телефона. Быстрая разработка и запуск под ключ.",
+    nav_work: "Работы", nav_services: "Услуги", nav_process: "Процесс", hire: "Заказать",
+    pill: "Беру новые проекты",
+    h1: "Сайты и веб-приложения для <em>малого бизнеса.</em>",
+    lead: "Лендинги, сайты для бизнеса и интерактивные веб-приложения, удобные с телефона. Дизайн, разработка и запуск за дни, а не месяцы.",
+    order: 'Заказать на Fiverr <span aria-hidden="true">→</span>',
+    see: 'Смотреть работы <span aria-hidden="true">↓</span>',
+    f1: "<b>3</b> работающих проекта", f2: "<b>Удобно с телефона</b> по умолчанию", f3: "<b>Без конструкторов</b>: быстрый чистый код",
+    work_k: "Работы", work_h: "Недавние проекты", work_p: "Все проекты работают: откройте их с телефона и попробуйте сами.",
+    p1_h: "Салон красоты Bisous", p1_t: "Сайт для бизнеса · Концепт",
+    p1_p: "Концепт редизайна для реального салона красоты: полный прайс по вкладкам, бренды, мастера, отзывы и кнопки записи в одно касание. Красиво на компьютере, удобно с телефона.",
+    p1_tags: "<li>Сайт для бизнеса</li><li>Прайс-лист</li><li>Онлайн-запись</li><li>Под телефон</li>",
+    demo: "Открыть демо", try: "Попробовать", used: "Веб-приложение · Им пользуются студенты",
+    p2_h: "Тренажёр формул по физике",
+    p2_p: "Квиз на 174 формулы по физике из 13 тем: нужно выбрать верную формулу среди похожих. Аккуратно свёрстанные формулы, учёт прогресса, а на телефон приложение ставится как обычное.",
+    p2_tags: "<li>Веб-приложение (PWA)</li><li>Движок квизов</li><li>Формулы</li><li>Работает офлайн</li>",
+    p3_h: "Тренажёр ЕГЭ по русскому",
+    p3_p: "Тренажёр к ЕГЭ по русскому языку: ударения, приставки пре- и при-, словарные слова. Ответ одним касанием, сохранение прогресса и повтор ошибок.",
+    p3_tags: "<li>Веб-приложение (PWA)</li><li>Сохранение прогресса</li><li>Повтор ошибок</li><li>Работает офлайн</li>",
+    svc_k: "Услуги", svc_h: "Что я могу для вас сделать", svc_p: "Понятный объём работ, фиксированная цена и рабочий результат, который можно открыть с телефона.",
+    s1_h: "Лендинги", s1_p: "Одна страница, которая превращает посетителей в звонки, сообщения и записи.",
+    s2_h: "Сайты для бизнеса", s2_p: "Услуги, цены, команда, отзывы, карта и запись: всё на одном быстром сайте.",
+    s3_h: "Веб-приложения", s3_p: "Квизы, калькуляторы и небольшие инструменты, которые ставятся на телефон и работают без интернета.",
+    s4_h: "Запуск и поддержка", s4_p: "Настрою хостинг, домен и HTTPS, а после запуска внесу нужные правки.",
+    pr_k: "Процесс", pr_h: "Как мы работаем",
+    st1_h: "Бриф", st1_p: "Вы рассказываете о бизнесе, клиентах и о том, что должен делать сайт.",
+    st2_h: "Первая версия", st2_p: "Через несколько дней вы получаете рабочую ссылку, а не картинку-макет.",
+    st3_h: "Правки", st3_p: "Доводим тексты, цвета и детали, пока всё не станет как надо.",
+    st4_h: "Запуск", st4_p: "Публикую сайт на быстром хостинге и передаю вам всё необходимое.",
+    note: "<b>Разработка с помощью ИИ.</b> Я использую современные ИИ-инструменты, чтобы проектировать и делать быстрее, а потом вручную проверяю каждую страницу на компьютере и телефоне. Скорость без халтуры.",
+    cta_h: "Нужен сайт для вашего бизнеса?", cta_p: "Расскажите, что нужно, и через несколько дней получите рабочую версию."
+  }
+};
+
+const EN = { _title: document.title, _desc: document.querySelector('meta[name="description"]').content };
+document.querySelectorAll("[data-i18n]").forEach(el => { EN[el.dataset.i18n] = el.innerHTML; });
+
+function setLang(lang) {
+  const dict = lang === "en" ? EN : (I18N[lang] || EN);
+  if (dict === EN) lang = "en";
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    const v = dict[el.dataset.i18n] ?? EN[el.dataset.i18n];
+    if (v != null) el.innerHTML = v;
+  });
+  document.documentElement.lang = lang;
+  document.title = dict._title;
+  document.querySelector('meta[name="description"]').content = dict._desc;
+  document.querySelectorAll("[data-lang]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
+  try { localStorage.setItem("lang", lang); } catch (e) {}
+}
+
+function startLang() {
+  const q = new URLSearchParams(location.search).get("lang");
+  if (q) return q;
+  try { const saved = localStorage.getItem("lang"); if (saved) return saved; } catch (e) {}
+  return (navigator.language || "en").toLowerCase().startsWith("ru") ? "ru" : "en";
+}
+
+document.querySelectorAll("[data-lang]").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
+setLang(startLang());
+
 if (FIVERR_URL) {
   document.querySelectorAll("[data-fiverr]").forEach(el => {
     el.hidden = false;
