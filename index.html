@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GGcreat0r — Websites &amp; web apps for small businesses</title>
+<meta name="description" content="Mobile-first websites, landing pages and interactive web apps for small businesses. Built fast, launched for you.">
+<meta property="og:title" content="GGcreat0r — Websites & web apps for small businesses">
+<meta property="og:description" content="Mobile-first websites, landing pages and interactive web apps. Built fast, launched for you.">
+<meta property="og:image" content="https://ggcreat0r.github.io/assets/img/bisou-desktop.webp">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23121212'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='34' text-anchor='middle' fill='%23F5F3EE'%3EG%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Space Grotesk";font-weight:500;font-display:swap;src:url(assets/fonts/space-grotesk-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Space Grotesk";font-weight:700;font-display:swap;src:url(assets/fonts/space-grotesk-latin-700-normal.woff2) format("woff2")}
+:root{
+  --bg:#F5F3EE; --ink:#121212; --muted:#5E5C57; --line:#DEDAD2; --card:#FFFFFF;
+  --accent:#4B3BFF; --accent-ink:#FFFFFF;
+  --head:"Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --body:ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --r:24px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:var(--head);font-weight:700;letter-spacing:-.025em;line-height:1.05;margin:0}
+p{margin:0}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+@media (min-width:800px){.wrap{padding:0 40px}}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;font:500 16px/1 var(--head);text-decoration:none;border:1.5px solid var(--ink);transition:transform .15s,background .15s,color .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.dark{background:var(--ink);color:var(--bg)}
+.btn.ghost{background:transparent}
+.btn.light{background:var(--bg);border-color:var(--bg);color:var(--ink)}
+[data-fiverr][hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* nav */
+nav.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid transparent}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{font:700 20px/1 var(--head);text-decoration:none;letter-spacing:-.02em}
+.brand span{color:var(--accent)}
+nav.top ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;align-items:center}
+nav.top ul a{text-decoration:none;font:500 15px/1 var(--head);color:var(--muted)}
+nav.top ul a:hover{color:var(--ink)}
+nav.top .btn{padding:10px 16px;font-size:14px}
+@media (max-width:700px){nav.top ul li.hide-sm{display:none}}
+
+/* hero */
+.hero{padding:72px 0 64px}
+@media (min-width:800px){.hero{padding:110px 0 90px}}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);font:500 14px/1 var(--head);margin-bottom:28px}
+.pill i{width:8px;height:8px;border-radius:50%;background:#1DB954;box-shadow:0 0 0 4px #1DB95426}
+.hero h1{font-size:clamp(42px,7.4vw,98px);max-width:14ch}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero .lead{margin-top:28px;max-width:560px;font-size:clamp(18px,2vw,21px);color:var(--muted)}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:56px;padding-top:24px;border-top:1px solid var(--line);font:500 15px/1.3 var(--head);color:var(--muted)}
+.facts b{color:var(--ink)}
+
+/* section heads */
+section{scroll-margin-top:80px}
+.sec{padding:72px 0}
+.sec-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:40px}
+.sec-head h2{font-size:clamp(34px,5vw,60px)}
+.sec-head p{max-width:420px;color:var(--muted)}
+.kicker{font:500 14px/1 var(--head);text-transform:uppercase;letter-spacing:.08em;color:var(--accent);margin-bottom:14px}
+
+/* work */
+.work{display:grid;gap:28px}
+.project{display:grid;gap:0;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+@media (min-width:900px){.project{grid-template-columns:1.45fr 1fr}}
+.media{position:relative;min-height:340px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:36px 24px}
+@media (min-width:900px){.media{min-height:520px}}
+.media.blush{background:#F3E3E1}
+.media.stone{background:#E8E7E3}
+.media.lilac{background:#E6E3FF}
+.browser{width:88%;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 30px 60px -20px rgba(0,0,0,.35);transform:translateX(-6%)}
+.browser .bar{height:26px;background:#ECEAE6;display:flex;align-items:center;gap:6px;padding:0 10px}
+.browser .bar i{width:9px;height:9px;border-radius:50%;background:#CFCBC4}
+.phone{width:min(42%,210px);aspect-ratio:9/19.5;border-radius:28px;border:7px solid #121212;overflow:hidden;background:#fff;box-shadow:0 30px 60px -18px rgba(0,0,0,.4);flex:none}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top}
+.media .phone.over{position:absolute;right:7%;bottom:-6%;width:min(30%,170px)}
+.media .duo{display:flex;gap:6%;justify-content:center;align-items:center;width:100%}
+.media .duo .phone:first-child{transform:translateY(-14px) rotate(-3deg)}
+.media .duo .phone:last-child{transform:translateY(14px) rotate(3deg)}
+.info{padding:32px 28px 34px;display:flex;flex-direction:column;gap:16px}
+@media (min-width:900px){.info{padding:48px 44px}}
+.info .num{font:500 14px/1 var(--head);color:var(--muted)}
+.info h3{font-size:clamp(28px,3vw,38px)}
+.info .type{font:500 15px/1.3 var(--head);color:var(--accent);margin-top:-6px}
+.info p{color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.tags li{font:500 13px/1 var(--head);padding:8px 12px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+.info .btn{align-self:flex-start;margin-top:auto}
+
+/* services */
+.services{display:grid;gap:16px}
+@media (min-width:700px){.services{grid-template-columns:1fr 1fr}}
+@media (min-width:1050px){.services{grid-template-columns:repeat(4,1fr)}}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px 24px;display:flex;flex-direction:column;gap:12px}
+.svc svg{width:34px;height:34px;stroke:var(--accent);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font-size:22px;letter-spacing:-.015em}
+.svc p{color:var(--muted);font-size:16px}
+
+/* process */
+.steps{display:grid;gap:0;list-style:none;margin:0;padding:0;counter-reset:s;border-top:1px solid var(--line)}
+@media (min-width:900px){.steps{grid-template-columns:repeat(4,1fr);border-top:0}}
+.steps li{counter-increment:s;padding:26px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:56px 1fr;gap:4px 12px}
+@media (min-width:900px){.steps li{display:block;padding:28px 28px 0 0;border-bottom:0;border-top:2px solid var(--ink)}}
+.steps li::before{content:"0" counter(s);font:700 15px/1.8 var(--head);color:var(--accent);grid-row:span 2}
+.steps h3{font-size:21px;margin:0 0 6px}
+@media (min-width:900px){.steps li::before{display:block;margin-bottom:14px}}
+.steps p{color:var(--muted);font-size:16px}
+.note{margin-top:36px;padding:22px 24px;border-radius:18px;background:var(--card);border:1px solid var(--line);color:var(--muted);display:flex;gap:14px;align-items:flex-start}
+.note b{color:var(--ink)}
+.note svg{flex:none;width:26px;height:26px;stroke:var(--accent);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-top:2px}
+
+/* cta */
+.cta{background:var(--ink);color:var(--bg);border-radius:var(--r);padding:56px 28px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:20px}
+@media (min-width:800px){.cta{padding:80px 40px}}
+.cta h2{font-size:clamp(32px,5vw,58px);max-width:16ch}
+.cta p{color:#B9B6AF;max-width:480px}
+
+footer{padding:40px 0 48px;color:var(--muted);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{text-decoration:none}
+footer a:hover{color:var(--ink)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<nav class="top" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top">GGcreat0r<span>.</span></a>
+    <ul>
+      <li class="hide-sm"><a href="#work">Work</a></li>
+      <li class="hide-sm"><a href="#services">Services</a></li>
+      <li class="hide-sm"><a href="#process">Process</a></li>
+      <li><a class="btn dark" data-fiverr hidden href="#">Hire me</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <span class="pill"><i></i>Available for new projects</span>
+    <h1>Websites &amp; web apps for <em>small businesses.</em></h1>
+    <p class="lead">Mobile-first landing pages, business websites and interactive web apps. Designed, built and launched in days, not months.</p>
+    <div class="ctas">
+      <a class="btn primary" data-fiverr hidden href="#">Order on Fiverr <span aria-hidden="true">→</span></a>
+      <a class="btn ghost" href="#work">See my work <span aria-hidden="true">↓</span></a>
+    </div>
+    <div class="facts">
+      <span><b>3</b> live projects</span>
+      <span><b>Mobile-first</b> by default</span>
+      <span><b>No page builders</b>: fast, clean code</span>
+    </div>
+  </div>
+</header>
+
+<section class="sec" id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="kicker">Selected work</div><h2>Recent projects</h2></div>
+      <p>Every project is live: open it on your phone and try it yourself.</p>
+    </div>
+
+    <div class="work">
+      <article class="project">
+        <div class="media blush">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i></div>
+            <img src="assets/img/bisou-desktop.webp" width="1440" height="900" alt="Bisous beauty salon website, desktop view: headline and list of service categories">
+          </div>
+          <div class="phone over"><img src="assets/img/bisou-mobile.webp" width="600" height="1298" alt="Bisous website on a phone" loading="lazy"></div>
+        </div>
+        <div class="info">
+          <span class="num">01</span>
+          <h3>Bisous beauty salon</h3>
+          <span class="type">Business website · Concept</span>
+          <p>A concept redesign for a real beauty salon: a full price list in tabs, partner brands, the team, reviews and one-tap booking buttons. Elegant on desktop, effortless on a phone.</p>
+          <ul class="tags"><li>Business website</li><li>Price list</li><li>Booking-ready</li><li>Mobile-first</li></ul>
+          <a class="btn dark" href="https://ggcreat0r.github.io/bisou-demo/" target="_blank" rel="noopener">Open live demo <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="media lilac">
+          <div class="duo">
+            <div class="phone"><img src="assets/img/fiz-quiz.webp" width="600" height="1298" alt="Physics trainer: a question with four similar formulas to choose from" loading="lazy"></div>
+            <div class="phone"><img src="assets/img/fiz-mobile.webp" width="600" height="1298" alt="Physics trainer: topic selection with progress counters" loading="lazy"></div>
+          </div>
+        </div>
+        <div class="info">
+          <span class="num">02</span>
+          <h3>Physics formulas trainer</h3>
+          <span class="type">Web app · Used by real students</span>
+          <p>A quiz app with 174 physics formulas across 13 topics: pick the right formula among look-alikes. Clean math rendering, progress tracking, and it installs on a phone like a native app.</p>
+          <ul class="tags"><li>Web app (PWA)</li><li>Quiz engine</li><li>Math rendering</li><li>Works offline</li></ul>
+          <a class="btn dark" href="https://formuly.egehelp.workers.dev" target="_blank" rel="noopener">Try the app <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="media stone">
+          <div class="duo">
+            <div class="phone"><img src="assets/img/ege-mobile.webp" width="600" height="1298" alt="Language exam trainer: settings with word categories and set sizes" loading="lazy"></div>
+            <div class="phone"><img src="assets/img/ege-quiz.webp" width="600" height="1298" alt="Language exam trainer: tap the stressed vowel in a word" loading="lazy"></div>
+          </div>
+        </div>
+        <div class="info">
+          <span class="num">03</span>
+          <h3>Language exam trainer</h3>
+          <span class="type">Web app · Used by real students</span>
+          <p>A trainer for the Russian language state exam: stress marks, tricky prefixes and vocabulary words. Tap-to-answer interaction, saved progress and smart repetition of mistakes.</p>
+          <ul class="tags"><li>Web app (PWA)</li><li>Saved progress</li><li>Mistake replay</li><li>Works offline</li></ul>
+          <a class="btn dark" href="https://ggcreat0r.github.io/EGE.RU/" target="_blank" rel="noopener">Try the app <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="kicker">Services</div><h2>What I can build for you</h2></div>
+      <p>Clear scope, fixed price, and a working result you can open on your phone.</p>
+    </div>
+    <div class="services">
+      <div class="svc">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 14h8M10 17h4"/></svg>
+        <h3>Landing pages</h3>
+        <p>One focused page that turns visitors into calls, messages and bookings.</p>
+      </div>
+      <div class="svc">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-6 9 6v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-6h6v6"/></svg>
+        <h3>Business websites</h3>
+        <p>Services, prices, team, reviews, map and booking links, all in one fast site.</p>
+      </div>
+      <div class="svc">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/><path d="M10 7l2 2 3-3"/></svg>
+        <h3>Web apps &amp; tools</h3>
+        <p>Quizzes, calculators and small tools that install on a phone and work offline.</p>
+      </div>
+      <div class="svc">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4-3 7.5-7 9-4-1.5-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
+        <h3>Launch &amp; support</h3>
+        <p>Hosting, domain and HTTPS set up for you, plus updates after launch.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="process">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="kicker">Process</div><h2>How we work together</h2></div>
+    </div>
+    <ol class="steps">
+      <li><h3>Brief</h3><p>You tell me about your business, your clients and what the site must do.</p></li>
+      <li><h3>First version</h3><p>You get a working preview link within a few days, not a static mockup.</p></li>
+      <li><h3>Revisions</h3><p>We polish texts, colors and details until it feels right.</p></li>
+      <li><h3>Launch</h3><p>I publish it on fast hosting and hand over everything you need.</p></li>
+    </ol>
+    <div class="note">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/></svg>
+      <p><b>AI-assisted development.</b> I use modern AI tools to design and build faster, then check every page by hand on desktop and mobile. You get the speed without cutting corners.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" data-fiverr hidden>
+  <div class="wrap">
+    <div class="cta">
+      <h2>Need a website for your business?</h2>
+      <p>Tell me what you need and get a working preview in a few days.</p>
+      <a class="btn light" data-fiverr href="#">Order on Fiverr <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 GGcreat0r</span>
+    <a href="https://github.com/GGcreat0r" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+</footer>
+
+<script>
+/* Ссылка на профиль Fiverr. Пока пусто, все кнопки «Hire me / Order on Fiverr» скрыты. */
+const FIVERR_URL = "";
+if (FIVERR_URL) {
+  document.querySelectorAll("[data-fiverr]").forEach(el => {
+    el.hidden = false;
+    if (el.tagName === "A") { el.href = FIVERR_URL; el.target = "_blank"; el.rel = "noopener"; }
+  });
+}
+</script>
+</body>
+</html>
