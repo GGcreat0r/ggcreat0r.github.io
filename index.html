@@ -52,7 +52,7 @@ nav.top ul a:hover{color:var(--ink)}
 nav.top .btn{padding:10px 16px;font-size:14px}
 @media (max-width:700px){nav.top ul li.hide-sm{display:none}}
 .lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--card)}
-.lang button{border:0;background:transparent;font:500 13px/1 var(--head);padding:7px 10px;border-radius:999px;cursor:pointer;color:var(--muted)}
+.lang button{border:0;background:transparent;font:500 13px/1 var(--head);padding:7px 9px;border-radius:999px;cursor:pointer;color:var(--muted)}
 .lang button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
 @media (max-width:700px){nav.top ul{gap:12px}}
 
@@ -148,7 +148,7 @@ footer a:hover{color:var(--ink)}
       <li class="hide-sm"><a href="#work" data-i18n="nav_work">Work</a></li>
       <li class="hide-sm"><a href="#services" data-i18n="nav_services">Services</a></li>
       <li class="hide-sm"><a href="#process" data-i18n="nav_process">Process</a></li>
-      <li><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="ru">RU</button></div></li>
+      <li><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="ru">RU</button><button type="button" data-lang="es">ES</button><button type="button" data-lang="de">DE</button><button type="button" data-lang="fr">FR</button></div></li>
       <li><a class="btn dark" data-fiverr hidden href="#" data-i18n="hire">Hire me</a></li>
     </ul>
   </div>
@@ -334,7 +334,110 @@ const I18N = {
     st4_h: "Запуск", st4_p: "Публикую сайт на быстром хостинге и передаю вам всё необходимое.",
     note: "<b>Разработка с помощью ИИ.</b> Я использую современные ИИ-инструменты, чтобы проектировать и делать быстрее, а потом вручную проверяю каждую страницу на компьютере и телефоне. Скорость без халтуры.",
     cta_h: "Нужен сайт для вашего бизнеса?", cta_p: "Расскажите, что нужно, и через несколько дней получите рабочую версию."
+  },
+  es: {
+    _title: "GGcreat0r — Sitios y apps web para pequeñas empresas",
+    _desc: "Sitios web, landing pages y aplicaciones web para pequeñas empresas, pensados para el móvil. Desarrollo rápido y lanzamiento llave en mano.",
+    nav_work: "Proyectos", nav_services: "Servicios", nav_process: "Proceso", hire: "Contratar",
+    pill: "Disponible para nuevos proyectos",
+    h1: "Sitios y apps web para <em>pequeñas empresas.</em>",
+    lead: "Landing pages, sitios web para negocios y aplicaciones web interactivas, pensados primero para el móvil. Diseñados, desarrollados y publicados en días, no en meses.",
+    order: 'Contratar en Fiverr <span aria-hidden="true">→</span>',
+    see: 'Ver mis proyectos <span aria-hidden="true">↓</span>',
+    f1: "<b>3</b> proyectos en línea", f2: "<b>Pensado para el móvil</b> desde el inicio", f3: "<b>Sin constructores</b>: código limpio y rápido",
+    work_k: "Proyectos", work_h: "Proyectos recientes", work_p: "Todos los proyectos están en línea: ábralos en su móvil y pruébelos.",
+    p1_h: "Salón de belleza Bisous", p1_t: "Sitio para negocio · Concepto",
+    p1_p: "Rediseño conceptual para un salón de belleza real: lista de precios completa por pestañas, marcas, equipo, reseñas y botones de reserva con un toque. Elegante en el ordenador, cómodo en el móvil.",
+    p1_tags: "<li>Sitio para negocio</li><li>Lista de precios</li><li>Reservas</li><li>Pensado para móvil</li>",
+    demo: "Ver demo", try: "Probar", used: "App web · Usada por estudiantes reales",
+    p2_h: "Entrenador de fórmulas de física",
+    p2_p: "Un quiz con 174 fórmulas de física en 13 temas: elija la fórmula correcta entre otras parecidas. Fórmulas bien presentadas, seguimiento del progreso y se instala en el móvil como una app nativa.",
+    p2_tags: "<li>App web (PWA)</li><li>Motor de quiz</li><li>Fórmulas</li><li>Funciona sin conexión</li>",
+    p3_h: "Entrenador de examen de lengua",
+    p3_p: "Un entrenador para el examen estatal de lengua rusa: acentuación, prefijos difíciles y vocabulario. Respuesta con un toque, progreso guardado y repaso de errores.",
+    p3_tags: "<li>App web (PWA)</li><li>Progreso guardado</li><li>Repaso de errores</li><li>Funciona sin conexión</li>",
+    svc_k: "Servicios", svc_h: "Qué puedo hacer por usted", svc_p: "Alcance claro, precio fijo y un resultado funcional que puede abrir en su móvil.",
+    s1_h: "Landing pages", s1_p: "Una página enfocada que convierte visitas en llamadas, mensajes y reservas.",
+    s2_h: "Sitios para negocios", s2_p: "Servicios, precios, equipo, reseñas, mapa y reservas, todo en un sitio rápido.",
+    s3_h: "Apps web y herramientas", s3_p: "Quizzes, calculadoras y pequeñas herramientas que se instalan en el móvil y funcionan sin conexión.",
+    s4_h: "Lanzamiento y soporte", s4_p: "Configuro el hosting, el dominio y HTTPS, y hago cambios después del lanzamiento.",
+    pr_k: "Proceso", pr_h: "Cómo trabajamos",
+    st1_h: "Briefing", st1_p: "Usted me cuenta sobre su negocio, sus clientes y lo que debe hacer el sitio.",
+    st2_h: "Primera versión", st2_p: "En pocos días recibe un enlace funcional, no una maqueta estática.",
+    st3_h: "Ajustes", st3_p: "Pulimos textos, colores y detalles hasta que todo quede bien.",
+    st4_h: "Lanzamiento", st4_p: "Publico el sitio en un hosting rápido y le entrego todo lo necesario.",
+    note: "<b>Desarrollo asistido por IA.</b> Uso herramientas modernas de IA para diseñar y desarrollar más rápido, y después reviso cada página a mano en ordenador y móvil. Rapidez sin atajos.",
+    cta_h: "¿Necesita un sitio web para su negocio?", cta_p: "Cuénteme lo que necesita y reciba una versión funcional en pocos días."
+  },
+  de: {
+    _title: "GGcreat0r — Websites & Web-Apps für kleine Unternehmen",
+    _desc: "Websites, Landingpages und Web-Apps für kleine Unternehmen, optimiert fürs Smartphone. Schnell entwickelt, schlüsselfertig online.",
+    nav_work: "Projekte", nav_services: "Leistungen", nav_process: "Ablauf", hire: "Beauftragen",
+    pill: "Offen für neue Projekte",
+    h1: "Websites &amp; Web-Apps für <em>kleine Unternehmen.</em>",
+    lead: "Landingpages, Unternehmenswebsites und interaktive Web-Apps, optimiert fürs Smartphone. Gestaltet, entwickelt und online in Tagen statt Monaten.",
+    order: 'Auf Fiverr beauftragen <span aria-hidden="true">→</span>',
+    see: 'Meine Projekte <span aria-hidden="true">↓</span>',
+    f1: "<b>3</b> Live-Projekte", f2: "<b>Mobile-first</b> als Standard", f3: "<b>Kein Baukasten</b>: schneller, sauberer Code",
+    work_k: "Projekte", work_h: "Aktuelle Projekte", work_p: "Alle Projekte sind live: Öffnen Sie sie auf dem Smartphone und probieren Sie sie selbst aus.",
+    p1_h: "Kosmetiksalon Bisous", p1_t: "Unternehmenswebsite · Konzept",
+    p1_p: "Ein Redesign-Konzept für einen echten Kosmetiksalon: komplette Preisliste in Tabs, Marken, Team, Bewertungen und Buchungsbuttons mit einem Tipp. Elegant am Desktop, mühelos am Smartphone.",
+    p1_tags: "<li>Unternehmenswebsite</li><li>Preisliste</li><li>Online-Buchung</li><li>Mobile-first</li>",
+    demo: "Live-Demo öffnen", try: "Ausprobieren", used: "Web-App · Von echten Lernenden genutzt",
+    p2_h: "Physik-Formeltrainer",
+    p2_p: "Eine Quiz-App mit 174 Physikformeln aus 13 Themen: Finden Sie die richtige Formel unter ähnlichen. Sauber dargestellte Formeln, Lernfortschritt, und die App lässt sich wie eine native App aufs Smartphone installieren.",
+    p2_tags: "<li>Web-App (PWA)</li><li>Quiz-Engine</li><li>Formeln</li><li>Offline nutzbar</li>",
+    p3_h: "Sprachprüfungs-Trainer",
+    p3_p: "Ein Trainer für die staatliche Russischprüfung: Betonung, knifflige Präfixe und Vokabeln. Antworten per Tipp, gespeicherter Fortschritt und Wiederholung von Fehlern.",
+    p3_tags: "<li>Web-App (PWA)</li><li>Gespeicherter Fortschritt</li><li>Fehlerwiederholung</li><li>Offline nutzbar</li>",
+    svc_k: "Leistungen", svc_h: "Was ich für Sie bauen kann", svc_p: "Klarer Umfang, Festpreis und ein funktionierendes Ergebnis, das Sie auf dem Smartphone öffnen können.",
+    s1_h: "Landingpages", s1_p: "Eine fokussierte Seite, die Besucher in Anrufe, Nachrichten und Buchungen verwandelt.",
+    s2_h: "Unternehmenswebsites", s2_p: "Leistungen, Preise, Team, Bewertungen, Karte und Buchung auf einer schnellen Website.",
+    s3_h: "Web-Apps &amp; Tools", s3_p: "Quizze, Rechner und kleine Tools, die sich aufs Smartphone installieren lassen und offline funktionieren.",
+    s4_h: "Start &amp; Support", s4_p: "Ich richte Hosting, Domain und HTTPS ein und übernehme Änderungen nach dem Start.",
+    pr_k: "Ablauf", pr_h: "So arbeiten wir zusammen",
+    st1_h: "Briefing", st1_p: "Sie erzählen mir von Ihrem Unternehmen, Ihren Kunden und davon, was die Website leisten soll.",
+    st2_h: "Erste Version", st2_p: "Nach wenigen Tagen erhalten Sie einen funktionierenden Link statt eines statischen Entwurfs.",
+    st3_h: "Feinschliff", st3_p: "Wir verfeinern Texte, Farben und Details, bis alles passt.",
+    st4_h: "Start", st4_p: "Ich veröffentliche die Website auf schnellem Hosting und übergebe Ihnen alles Nötige.",
+    note: "<b>KI-gestützte Entwicklung.</b> Ich nutze moderne KI-Tools, um schneller zu gestalten und zu entwickeln, und prüfe danach jede Seite von Hand auf Desktop und Smartphone. Tempo ohne Abstriche bei der Qualität.",
+    cta_h: "Brauchen Sie eine Website für Ihr Unternehmen?", cta_p: "Sagen Sie mir, was Sie brauchen, und erhalten Sie in wenigen Tagen eine funktionierende Version."
+  },
+  fr: {
+    _title: "GGcreat0r — Sites et apps web pour petites entreprises",
+    _desc: "Sites web, landing pages et applications web pour petites entreprises, pensés pour le mobile. Développement rapide, mise en ligne clés en main.",
+    nav_work: "Projets", nav_services: "Services", nav_process: "Méthode", hire: "Commander",
+    pill: "Disponible pour de nouveaux projets",
+    h1: "Sites &amp; apps web pour <em>petites entreprises.</em>",
+    lead: "Landing pages, sites vitrines et applications web interactives, pensés d’abord pour le mobile. Conçus, développés et mis en ligne en quelques jours, pas en quelques mois.",
+    order: 'Commander sur Fiverr <span aria-hidden="true">→</span>',
+    see: 'Voir mes projets <span aria-hidden="true">↓</span>',
+    f1: "<b>3</b> projets en ligne", f2: "<b>Mobile-first</b> par défaut", f3: "<b>Sans constructeur</b>&nbsp;: code propre et rapide",
+    work_k: "Projets", work_h: "Projets récents", work_p: "Tous les projets sont en ligne&nbsp;: ouvrez-les sur votre téléphone et testez-les.",
+    p1_h: "Salon de beauté Bisous", p1_t: "Site vitrine · Concept",
+    p1_p: "Une refonte conceptuelle pour un vrai salon de beauté&nbsp;: grille tarifaire complète par onglets, marques, équipe, avis et boutons de réservation en un geste. Élégant sur ordinateur, fluide sur mobile.",
+    p1_tags: "<li>Site vitrine</li><li>Grille tarifaire</li><li>Réservation</li><li>Mobile-first</li>",
+    demo: "Voir la démo", try: "Essayer", used: "Application web · Utilisée par de vrais élèves",
+    p2_h: "Entraîneur de formules de physique",
+    p2_p: "Un quiz de 174 formules de physique réparties en 13 thèmes&nbsp;: trouvez la bonne formule parmi des formules similaires. Formules bien affichées, suivi de la progression, et l’app s’installe sur le téléphone comme une application native.",
+    p2_tags: "<li>App web (PWA)</li><li>Moteur de quiz</li><li>Formules</li><li>Fonctionne hors ligne</li>",
+    p3_h: "Entraîneur d’examen de langue",
+    p3_p: "Un entraîneur pour l’examen d’État de russe&nbsp;: accent tonique, préfixes délicats et vocabulaire. Réponse en un geste, progression sauvegardée et révision des erreurs.",
+    p3_tags: "<li>App web (PWA)</li><li>Progression sauvegardée</li><li>Révision des erreurs</li><li>Fonctionne hors ligne</li>",
+    svc_k: "Services", svc_h: "Ce que je peux créer pour vous", svc_p: "Un périmètre clair, un prix fixe et un résultat fonctionnel à ouvrir sur votre téléphone.",
+    s1_h: "Landing pages", s1_p: "Une page ciblée qui transforme les visiteurs en appels, messages et réservations.",
+    s2_h: "Sites vitrines", s2_p: "Services, tarifs, équipe, avis, carte et réservation, réunis sur un site rapide.",
+    s3_h: "Apps web &amp; outils", s3_p: "Quiz, calculateurs et petits outils qui s’installent sur le téléphone et fonctionnent hors ligne.",
+    s4_h: "Mise en ligne &amp; suivi", s4_p: "Je configure l’hébergement, le domaine et le HTTPS, puis j’effectue les modifications après le lancement.",
+    pr_k: "Méthode", pr_h: "Comment nous travaillons",
+    st1_h: "Brief", st1_p: "Vous me parlez de votre activité, de vos clients et de ce que le site doit faire.",
+    st2_h: "Première version", st2_p: "En quelques jours, vous recevez un lien fonctionnel, pas une maquette statique.",
+    st3_h: "Ajustements", st3_p: "Nous peaufinons les textes, les couleurs et les détails jusqu’à ce que tout vous convienne.",
+    st4_h: "Mise en ligne", st4_p: "Je publie le site sur un hébergement rapide et vous remets tout le nécessaire.",
+    note: "<b>Développement assisté par IA.</b> J’utilise des outils d’IA modernes pour concevoir et développer plus vite, puis je vérifie chaque page à la main sur ordinateur et sur mobile. La rapidité, sans bâcler.",
+    cta_h: "Besoin d’un site pour votre entreprise&nbsp;?", cta_p: "Dites-moi ce dont vous avez besoin et recevez une version fonctionnelle en quelques jours."
   }
+
 };
 
 const EN = { _title: document.title, _desc: document.querySelector('meta[name="description"]').content };
@@ -358,7 +461,11 @@ function startLang() {
   const q = new URLSearchParams(location.search).get("lang");
   if (q) return q;
   try { const saved = localStorage.getItem("lang"); if (saved) return saved; } catch (e) {}
-  return (navigator.language || "en").toLowerCase().startsWith("ru") ? "ru" : "en";
+  for (const l of (navigator.languages || [navigator.language || "en"])) {
+    const code = l.toLowerCase().slice(0, 2);
+    if (code === "en" || I18N[code]) return code;
+  }
+  return "en";
 }
 
 document.querySelectorAll("[data-lang]").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
