@@ -180,6 +180,23 @@ footer a:hover{color:var(--ink)}
 
     <div class="work">
       <article class="project">
+        <div class="media lilac">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i></div>
+            <img src="assets/img/primerka-desktop.webp" width="1440" height="900" alt="Site Try-On: settings on the left, a car service website preview on the right">
+          </div>
+          <div class="phone over"><img src="assets/img/primerka-mobile.webp" width="600" height="1298" alt="The same tool showing a beauty salon website on a phone" loading="lazy"></div>
+        </div>
+        <div class="info">
+          <span class="num">01</span>
+          <h3 data-i18n="p2_h">Site Try-On</h3>
+          <span class="type" data-i18n="p2_t">Interactive demo · My own product</span>
+          <p data-i18n="p2_p">Type a business name, pick an industry and a color, and the whole website rebuilds in front of you. Inside: a repair cost calculator, time-slot booking and a first-visit helper. Each version can be shared as a link. The interface is in Russian.</p>
+          <ul class="tags" data-i18n="p2_tags"><li>Live customizer</li><li>3 industries</li><li>Calculator &amp; booking</li><li>Mobile-first</li></ul>
+          <a class="btn dark" href="https://ggcreat0r.github.io/primerka/" target="_blank" rel="noopener"><span data-i18n="demo">Open live demo</span> <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="project">
         <div class="media blush">
           <div class="browser"><div class="bar"><i></i><i></i><i></i></div>
             <img src="assets/img/bisou-desktop.webp" width="1440" height="900" alt="Bisous beauty salon website, desktop view: headline and list of service categories">
@@ -187,29 +204,12 @@ footer a:hover{color:var(--ink)}
           <div class="phone over"><img src="assets/img/bisou-mobile.webp" width="600" height="1298" alt="Bisous website on a phone" loading="lazy"></div>
         </div>
         <div class="info">
-          <span class="num">01</span>
+          <span class="num">02</span>
           <h3 data-i18n="p1_h">Bisous beauty salon</h3>
           <span class="type" data-i18n="p1_t">Business website · Concept</span>
           <p data-i18n="p1_p">A concept redesign for a real beauty salon: a full price list in tabs, partner brands, the team, reviews and one-tap booking buttons. Elegant on desktop, effortless on a phone.</p>
           <ul class="tags" data-i18n="p1_tags"><li>Business website</li><li>Price list</li><li>Booking-ready</li><li>Mobile-first</li></ul>
           <a class="btn dark" href="https://ggcreat0r.github.io/bisou-demo/" target="_blank" rel="noopener"><span data-i18n="demo">Open live demo</span> <span aria-hidden="true">↗</span></a>
-        </div>
-      </article>
-
-      <article class="project">
-        <div class="media lilac">
-          <div class="duo">
-            <div class="phone"><img src="assets/img/fiz-quiz.webp" width="600" height="1298" alt="Physics trainer: a question with four similar formulas to choose from" loading="lazy"></div>
-            <div class="phone"><img src="assets/img/fiz-mobile.webp" width="600" height="1298" alt="Physics trainer: topic selection with progress counters" loading="lazy"></div>
-          </div>
-        </div>
-        <div class="info">
-          <span class="num">02</span>
-          <h3 data-i18n="p2_h">Physics formulas trainer</h3>
-          <span class="type" data-i18n="used">Web app · Used by real students</span>
-          <p data-i18n="p2_p">A quiz app with 174 physics formulas across 13 topics: pick the right formula among look-alikes. Clean math rendering, progress tracking, and it installs on a phone like a native app.</p>
-          <ul class="tags" data-i18n="p2_tags"><li>Web app (PWA)</li><li>Quiz engine</li><li>Math rendering</li><li>Works offline</li></ul>
-          <a class="btn dark" href="https://formuly.egehelp.workers.dev" target="_blank" rel="noopener"><span data-i18n="try">Try the app</span> <span aria-hidden="true">↗</span></a>
         </div>
       </article>
 
@@ -316,9 +316,9 @@ const I18N = {
     p1_p: "Концепт редизайна для реального салона красоты: полный прайс по вкладкам, бренды, мастера, отзывы и кнопки записи в одно касание. Красиво на компьютере, удобно с телефона.",
     p1_tags: "<li>Сайт для бизнеса</li><li>Прайс-лист</li><li>Онлайн-запись</li><li>Под телефон</li>",
     demo: "Открыть демо", try: "Попробовать", used: "Веб-приложение · Им пользуются студенты",
-    p2_h: "Тренажёр формул по физике",
-    p2_p: "Квиз на 174 формулы по физике из 13 тем: нужно выбрать верную формулу среди похожих. Аккуратно свёрстанные формулы, учёт прогресса, а на телефон приложение ставится как обычное.",
-    p2_tags: "<li>Веб-приложение (PWA)</li><li>Движок квизов</li><li>Формулы</li><li>Работает офлайн</li>",
+    p2_h: "Примерка сайта", p2_t: "Интерактивное демо · Свой продукт",
+    p2_p: "Введите название бизнеса, выберите нишу и цвет, и весь сайт перестроится у вас на глазах. Внутри калькулятор ремонта, запись на свободное время и подбор первого визита. Готовый вариант можно отправить ссылкой.",
+    p2_tags: "<li>Настройка на лету</li><li>3 ниши</li><li>Калькулятор и запись</li><li>Под телефон</li>",
     p3_h: "Тренажёр ЕГЭ по русскому",
     p3_p: "Тренажёр к ЕГЭ по русскому языку: ударения, приставки пре- и при-, словарные слова. Ответ одним касанием, сохранение прогресса и повтор ошибок.",
     p3_tags: "<li>Веб-приложение (PWA)</li><li>Сохранение прогресса</li><li>Повтор ошибок</li><li>Работает офлайн</li>",
@@ -350,9 +350,9 @@ const I18N = {
     p1_p: "Rediseño conceptual para un salón de belleza real: lista de precios completa por pestañas, marcas, equipo, reseñas y botones de reserva con un toque. Elegante en el ordenador, cómodo en el móvil.",
     p1_tags: "<li>Sitio para negocio</li><li>Lista de precios</li><li>Reservas</li><li>Pensado para móvil</li>",
     demo: "Ver demo", try: "Probar", used: "App web · Usada por estudiantes reales",
-    p2_h: "Entrenador de fórmulas de física",
-    p2_p: "Un quiz con 174 fórmulas de física en 13 temas: elija la fórmula correcta entre otras parecidas. Fórmulas bien presentadas, seguimiento del progreso y se instala en el móvil como una app nativa.",
-    p2_tags: "<li>App web (PWA)</li><li>Motor de quiz</li><li>Fórmulas</li><li>Funciona sin conexión</li>",
+    p2_h: "Probador de sitios web", p2_t: "Demo interactiva · Producto propio",
+    p2_p: "Escriba el nombre del negocio, elija el sector y el color, y todo el sitio se adapta al instante. Incluye calculadora de reparaciones, reserva por horas y ayuda para la primera visita. Cada versión se comparte con un enlace. La interfaz está en ruso.",
+    p2_tags: "<li>Personalización en vivo</li><li>3 sectores</li><li>Calculadora y reservas</li><li>Pensado para móvil</li>",
     p3_h: "Entrenador de examen de lengua",
     p3_p: "Un entrenador para el examen estatal de lengua rusa: acentuación, prefijos difíciles y vocabulario. Respuesta con un toque, progreso guardado y repaso de errores.",
     p3_tags: "<li>App web (PWA)</li><li>Progreso guardado</li><li>Repaso de errores</li><li>Funciona sin conexión</li>",
@@ -384,9 +384,9 @@ const I18N = {
     p1_p: "Ein Redesign-Konzept für einen echten Kosmetiksalon: komplette Preisliste in Tabs, Marken, Team, Bewertungen und Buchungsbuttons mit einem Tipp. Elegant am Desktop, mühelos am Smartphone.",
     p1_tags: "<li>Unternehmenswebsite</li><li>Preisliste</li><li>Online-Buchung</li><li>Mobile-first</li>",
     demo: "Live-Demo öffnen", try: "Ausprobieren", used: "Web-App · Von echten Lernenden genutzt",
-    p2_h: "Physik-Formeltrainer",
-    p2_p: "Eine Quiz-App mit 174 Physikformeln aus 13 Themen: Finden Sie die richtige Formel unter ähnlichen. Sauber dargestellte Formeln, Lernfortschritt, und die App lässt sich wie eine native App aufs Smartphone installieren.",
-    p2_tags: "<li>Web-App (PWA)</li><li>Quiz-Engine</li><li>Formeln</li><li>Offline nutzbar</li>",
+    p2_h: "Website-Anprobe", p2_t: "Interaktive Demo · Eigenes Produkt",
+    p2_p: "Firmennamen eingeben, Branche und Farbe wählen, und die ganze Website passt sich sofort an. Mit Reparaturkostenrechner, Terminbuchung und Hilfe für den ersten Besuch. Jede Variante lässt sich als Link teilen. Die Oberfläche ist auf Russisch.",
+    p2_tags: "<li>Live-Anpassung</li><li>3 Branchen</li><li>Rechner &amp; Buchung</li><li>Mobile-first</li>",
     p3_h: "Sprachprüfungs-Trainer",
     p3_p: "Ein Trainer für die staatliche Russischprüfung: Betonung, knifflige Präfixe und Vokabeln. Antworten per Tipp, gespeicherter Fortschritt und Wiederholung von Fehlern.",
     p3_tags: "<li>Web-App (PWA)</li><li>Gespeicherter Fortschritt</li><li>Fehlerwiederholung</li><li>Offline nutzbar</li>",
@@ -418,9 +418,9 @@ const I18N = {
     p1_p: "Une refonte conceptuelle pour un vrai salon de beauté&nbsp;: grille tarifaire complète par onglets, marques, équipe, avis et boutons de réservation en un geste. Élégant sur ordinateur, fluide sur mobile.",
     p1_tags: "<li>Site vitrine</li><li>Grille tarifaire</li><li>Réservation</li><li>Mobile-first</li>",
     demo: "Voir la démo", try: "Essayer", used: "Application web · Utilisée par de vrais élèves",
-    p2_h: "Entraîneur de formules de physique",
-    p2_p: "Un quiz de 174 formules de physique réparties en 13 thèmes&nbsp;: trouvez la bonne formule parmi des formules similaires. Formules bien affichées, suivi de la progression, et l’app s’installe sur le téléphone comme une application native.",
-    p2_tags: "<li>App web (PWA)</li><li>Moteur de quiz</li><li>Formules</li><li>Fonctionne hors ligne</li>",
+    p2_h: "Essayage de site web", p2_t: "Démo interactive · Produit personnel",
+    p2_p: "Saisissez le nom de l’entreprise, choisissez le secteur et la couleur, et tout le site s’adapte aussitôt. Avec un calculateur de réparation, la réservation par créneau et une aide pour la première visite. Chaque version se partage par un lien. L’interface est en russe.",
+    p2_tags: "<li>Personnalisation en direct</li><li>3 secteurs</li><li>Calculateur et réservation</li><li>Mobile-first</li>",
     p3_h: "Entraîneur d’examen de langue",
     p3_p: "Un entraîneur pour l’examen d’État de russe&nbsp;: accent tonique, préfixes délicats et vocabulaire. Réponse en un geste, progression sauvegardée et révision des erreurs.",
     p3_tags: "<li>App web (PWA)</li><li>Progression sauvegardée</li><li>Révision des erreurs</li><li>Fonctionne hors ligne</li>",
