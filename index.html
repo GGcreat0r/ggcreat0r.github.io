@@ -38,7 +38,6 @@ p{margin:0}
 .btn.dark{background:var(--ink);color:var(--bg)}
 .btn.ghost{background:transparent}
 .btn.light{background:var(--bg);border-color:var(--bg);color:var(--ink)}
-[data-fiverr][hidden]{display:none!important}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 
 /* nav */
@@ -149,7 +148,7 @@ footer a:hover{color:var(--ink)}
       <li class="hide-sm"><a href="#services" data-i18n="nav_services">Services</a></li>
       <li class="hide-sm"><a href="#process" data-i18n="nav_process">Process</a></li>
       <li><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="ru">RU</button><button type="button" data-lang="es">ES</button><button type="button" data-lang="de">DE</button><button type="button" data-lang="fr">FR</button></div></li>
-      <li><a class="btn dark" data-fiverr hidden href="#" data-i18n="hire">Hire me</a></li>
+      <li class="hide-sm"><a class="btn dark" href="https://t.me/Flykm" target="_blank" rel="noopener" data-i18n="hire">Hire me</a></li>
     </ul>
   </div>
 </nav>
@@ -160,7 +159,7 @@ footer a:hover{color:var(--ink)}
     <h1 data-i18n="h1">Websites &amp; web apps for <em>small businesses.</em></h1>
     <p class="lead" data-i18n="lead">Mobile-first landing pages, business websites and interactive web apps. Designed, built and launched in days, not months.</p>
     <div class="ctas">
-      <a class="btn primary" data-fiverr hidden href="#" data-i18n="order">Order on Fiverr <span aria-hidden="true">→</span></a>
+      <a class="btn primary" href="https://t.me/Flykm" target="_blank" rel="noopener" data-i18n="order">Message me on Telegram <span aria-hidden="true">→</span></a>
       <a class="btn ghost" href="#work" data-i18n="see">See my work <span aria-hidden="true">↓</span></a>
     </div>
     <div class="facts">
@@ -278,12 +277,12 @@ footer a:hover{color:var(--ink)}
   </div>
 </section>
 
-<section class="sec" data-fiverr hidden>
+<section class="sec" id="contact">
   <div class="wrap">
     <div class="cta">
       <h2 data-i18n="cta_h">Need a website for your business?</h2>
       <p data-i18n="cta_p">Tell me what you need and get a working preview in a few days.</p>
-      <a class="btn light" data-fiverr href="#" data-i18n="order">Order on Fiverr <span aria-hidden="true">→</span></a>
+      <a class="btn light" href="https://t.me/Flykm" target="_blank" rel="noopener" data-i18n="order">Message me on Telegram <span aria-hidden="true">→</span></a>
     </div>
   </div>
 </section>
@@ -291,14 +290,12 @@ footer a:hover{color:var(--ink)}
 <footer>
   <div class="wrap">
     <span>© 2026 GGcreat0r</span>
+    <a href="https://t.me/Flykm" target="_blank" rel="noopener">Telegram ↗</a>
     <a href="https://github.com/GGcreat0r" target="_blank" rel="noopener">GitHub ↗</a>
   </div>
 </footer>
 
 <script>
-/* Ссылка на профиль Fiverr. Пока пусто, все кнопки «Hire me / Order on Fiverr» скрыты. */
-const FIVERR_URL = "";
-
 /* Переводы. Английский берётся прямо из HTML, здесь только остальные языки. */
 const I18N = {
   ru: {
@@ -308,7 +305,7 @@ const I18N = {
     pill: "Беру новые проекты",
     h1: "Сайты и веб-приложения для <em>малого бизнеса.</em>",
     lead: "Лендинги, сайты для бизнеса и интерактивные веб-приложения, удобные с телефона. Дизайн, разработка и запуск за дни, а не месяцы.",
-    order: 'Заказать на Fiverr <span aria-hidden="true">→</span>',
+    order: 'Написать в Telegram <span aria-hidden="true">→</span>',
     see: 'Смотреть работы <span aria-hidden="true">↓</span>',
     f1: "<b>3</b> работающих проекта", f2: "<b>Удобно с телефона</b> по умолчанию", f3: "<b>Без конструкторов</b>: быстрый чистый код",
     work_k: "Работы", work_h: "Недавние проекты", work_p: "Все проекты работают: откройте их с телефона и попробуйте сами.",
@@ -342,7 +339,7 @@ const I18N = {
     pill: "Disponible para nuevos proyectos",
     h1: "Sitios y apps web para <em>pequeñas empresas.</em>",
     lead: "Landing pages, sitios web para negocios y aplicaciones web interactivas, pensados primero para el móvil. Diseñados, desarrollados y publicados en días, no en meses.",
-    order: 'Contratar en Fiverr <span aria-hidden="true">→</span>',
+    order: 'Escribirme por Telegram <span aria-hidden="true">→</span>',
     see: 'Ver mis proyectos <span aria-hidden="true">↓</span>',
     f1: "<b>3</b> proyectos en línea", f2: "<b>Pensado para el móvil</b> desde el inicio", f3: "<b>Sin constructores</b>: código limpio y rápido",
     work_k: "Proyectos", work_h: "Proyectos recientes", work_p: "Todos los proyectos están en línea: ábralos en su móvil y pruébelos.",
@@ -376,7 +373,7 @@ const I18N = {
     pill: "Offen für neue Projekte",
     h1: "Websites &amp; Web-Apps für <em>kleine Unternehmen.</em>",
     lead: "Landingpages, Unternehmenswebsites und interaktive Web-Apps, optimiert fürs Smartphone. Gestaltet, entwickelt und online in Tagen statt Monaten.",
-    order: 'Auf Fiverr beauftragen <span aria-hidden="true">→</span>',
+    order: 'Auf Telegram schreiben <span aria-hidden="true">→</span>',
     see: 'Meine Projekte <span aria-hidden="true">↓</span>',
     f1: "<b>3</b> Live-Projekte", f2: "<b>Mobile-first</b> als Standard", f3: "<b>Kein Baukasten</b>: schneller, sauberer Code",
     work_k: "Projekte", work_h: "Aktuelle Projekte", work_p: "Alle Projekte sind live: Öffnen Sie sie auf dem Smartphone und probieren Sie sie selbst aus.",
@@ -410,7 +407,7 @@ const I18N = {
     pill: "Disponible pour de nouveaux projets",
     h1: "Sites &amp; apps web pour <em>petites entreprises.</em>",
     lead: "Landing pages, sites vitrines et applications web interactives, pensés d’abord pour le mobile. Conçus, développés et mis en ligne en quelques jours, pas en quelques mois.",
-    order: 'Commander sur Fiverr <span aria-hidden="true">→</span>',
+    order: 'M’écrire sur Telegram <span aria-hidden="true">→</span>',
     see: 'Voir mes projets <span aria-hidden="true">↓</span>',
     f1: "<b>3</b> projets en ligne", f2: "<b>Mobile-first</b> par défaut", f3: "<b>Sans constructeur</b>&nbsp;: code propre et rapide",
     work_k: "Projets", work_h: "Projets récents", work_p: "Tous les projets sont en ligne&nbsp;: ouvrez-les sur votre téléphone et testez-les.",
@@ -470,13 +467,6 @@ function startLang() {
 
 document.querySelectorAll("[data-lang]").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
 setLang(startLang());
-
-if (FIVERR_URL) {
-  document.querySelectorAll("[data-fiverr]").forEach(el => {
-    el.hidden = false;
-    if (el.tagName === "A") { el.href = FIVERR_URL; el.target = "_blank"; el.rel = "noopener"; }
-  });
-}
 </script>
 </body>
 </html>
